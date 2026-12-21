@@ -23,4 +23,4 @@
 
 ## License
 
-MIT License. See [LICENSE](LICENSE) for details.
+MITNC-1.0. See [LICENSE](LICENSE) for details.
